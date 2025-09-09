@@ -1,0 +1,11 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\CategoryController;
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+// Resource route for categories
+Route::resource('categories', \App\Http\Controllers\CategoryController::class);
